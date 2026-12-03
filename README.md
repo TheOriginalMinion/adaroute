@@ -1,6 +1,6 @@
 # AdaRoute: Threshold-Calibrated Decision-Entropy Routing & Bayesian Virtual Evidence Pooling
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/github/1438646566.svg)](https://doi.org/10.5281/zenodo.24781759)
 
 **`AdaRoute`** (Adaptive Decision-Entropy Allocation Router) is a lightweight, domain-agnostic Python library that couples fast probabilistic tabular or graphical "System 1" estimators (`scikit-learn`, `pgmpy`) with tiered "System 2" test-time Large Language Model (LLM) deliberation (`LOW`, `MEDIUM`, `HIGH`).
 
